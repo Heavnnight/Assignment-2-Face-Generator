@@ -1,0 +1,7 @@
+Honestly, this assignment was really hard at first . I had to figure out how to make a face that changes with the mouse and also has colors that can change when I press C. It took me a while to understand how all the variables work togetherface size, eye size, mouth, eyebrows, blush, everything.
+
+At first, it felt confusing because I didn’t know how to make the features grow and shrink naturally with the mouse. But after testing and tweaking numbers, I finally got it to feel interactive and kind of fun.
+
+What I discovered is that using parameters gives you a lot of freedom. I don’t have to draw every face everytime.
+
+In the end, it was challenging and frustrating, but also kinda fun.
